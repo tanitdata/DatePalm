@@ -14,6 +14,12 @@ index in southern Tunisia" — published in *Agricultural Water Management*
 A preprint is also available on EarthArXiv:
 [https://doi.org/10.31223/X5648P](https://doi.org/10.31223/X5648P).
 
+**Second study (this repository also supports):** "The fossil-water debt of
+agricultural exports: satellite gravimetry and a climate–yield re-coupling
+index, demonstrated for Tunisian dates" — under review. Data and code specific
+to that study are in [`ecological_debt/`](ecological_debt/); it reuses the shared
+data spine below and adds a fossil-water-debt valuation layer.
+
 **Authors:** Tarek Gasmi, Ramzi Guesmi, Slim Abdelbari, Soura Boulaares, Sajeda Albarghati
 
 ---
@@ -65,7 +71,8 @@ DatePalm/
 │   ├── figures/          ← All diagnostic and result figures
 │   └── *.csv             ← Metrics, SHAP, rolling correlations
 ├── models/              ← Feature list (trained .pkl excluded — see README)
-└── documentation/       ← Thesis outline, connex PFE specification
+├── documentation/       ← Thesis outline, connex PFE specification
+└── ecological_debt/     ← Data & code for the fossil-water-debt study (see its README)
 ```
 
 ## Data sources
