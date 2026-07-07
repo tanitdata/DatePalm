@@ -54,6 +54,9 @@ detrending method, and placebo-feature tests.
 
 ### 4. Fossil-water debt of exports ≈ half of export revenue
 
+![Fossil-water debt vs export revenue](ecological_debt/figures/fig5_debt_trajectory.png)
+*The consumptive fossil-water debt band tracks below export revenue, 2002–2024; the 2024 band is $55M–$161M–$253M (≈18–53–83% of revenue), with the gross-extraction figure as a labelled upper reference.*
+
 *(Second study — see [`ecological_debt/`](ecological_debt/).)* Pricing the
 consumptive fossil water embedded in Tunisian date exports at replacement
 (desalination) cost, the 2024 embedded debt is **≈ $161 M, about 53 % of
