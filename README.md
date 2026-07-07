@@ -119,7 +119,7 @@ Four governorates of southern Tunisia: Tozeur, Kébili, Gafsa, Gabès.
 1. Clone this repository
 2. Download the GRACE NetCDF file (see `data/grace_podaac/README.md`)
 3. Open `notebooks/DatePalm_GEE_Data_Pipeline.ipynb` in Google Colab
-4. Authenticate with GEE (project: `bonplan-6c907`)
+4. Authenticate with GEE (project: `your-gee-project-id`)
 5. Run all cells — this extracts satellite data and compiles master datasets
 6. Open `notebooks/DatePalm_FeatureEng_Modeling.ipynb` in Colab
 7. Run all cells — this reproduces modeling, decoupling analysis, and the yield/ha critical test
