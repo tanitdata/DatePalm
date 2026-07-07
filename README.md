@@ -52,6 +52,18 @@ slope is +0.031 yr⁻¹ (HAC p = 3.7×10⁻⁶). The signal survives area
 normalization (Δ|r| = +0.444) and is robust to break-year choice,
 detrending method, and placebo-feature tests.
 
+### 4. Fossil-water debt of exports ≈ half of export revenue
+
+*(Second study — see [`ecological_debt/`](ecological_debt/).)* Pricing the
+consumptive fossil water embedded in Tunisian date exports at replacement
+(desalination) cost, the 2024 embedded debt is **≈ $161 M, about 53 % of
+export revenue** — roughly one dollar of unpriced fossil-water debt in every
+kilogram sold for two. It is at least ~17 % under the most conservative
+assumptions and reaches ~106 % on the gross-extraction upper reference. The
+ratio of revenue to this debt (a *Sovereign Return Ratio*) stays near two
+across 2002–2024: rising export earnings have been accompanied by continued
+liquidation of non-renewable water capital, not by mining it more valuably.
+
 ---
 
 ## Repository structure
@@ -88,20 +100,31 @@ DatePalm/
 | CRDA | Aquifer exploitation bulletins | Governorate | 2020–2024 |
 | agridata.tn | Palm area, exports, arboriculture | National/Gov. | Various |
 
-## Acknowledgment: data access via TanitData
+## Acknowledgment: data access via TanitData MCP servers
 
-Ground-truth datasets from Tunisia's agricultural open data portal
-([catalog.agridata.tn](https://catalog.agridata.tn)) were accessed
-programmatically through the [TanitData MCP server](https://github.com/tanitdata/agridata-mcp),
-which provides a semantic vocabulary-bridging layer for Arabic/French
-agricultural datasets. Datasets retrieved via TanitData for this study:
+Ground-truth datasets were accessed programmatically through TanitData's
+domain-adapted MCP servers, which expose Tunisian open-data portals to AI
+agents as clean, structured tools.
+
+Agricultural datasets from Tunisia's agricultural open data portal
+([catalog.agridata.tn](https://catalog.agridata.tn)) were retrieved via the
+[agridata MCP server](https://github.com/tanitdata/agridata-mcp), which
+provides a semantic vocabulary-bridging layer for Arabic/French agricultural
+datasets:
 
 - **ONAGRI production data:** "Évolution de la production des dattes" (DGPA)
 - **CRDA aquifer bulletins:** Exploitation rates, well counts, salinity — for Tozeur, Kébili, Gafsa, Gabès
 - **DGPA area data:** "Répartition de la superficie des plantations de palmier dattier en ha"
 - **CRDA arboriculture:** Delegation-level palm area for Tozeur, Kébili, Gabès
-- **INS export statistics:** Monthly export volumes and values
 - **ONAGRI bibliography:** 25,000+ agricultural research records searched for literature review
+
+National trade and statistics used in the fossil-water-debt study were
+retrieved from Tunisia's National Institute of Statistics (INS) DataStore via
+the [INS MCP server](https://github.com/tanitdata/ins-tunisia-mcp), which
+exposes the INS data portal (census, demographics, national-accounts and
+external-trade time series) as structured tools:
+
+- **INS export statistics:** Monthly date-export volumes and values (2018–2025)
 
 ## Study area
 
@@ -165,5 +188,16 @@ data access tool:
   note      = {MCP server providing AI-mediated access to
                catalog.agridata.tn with semantic layer for
                vocabulary bridging}
+}
+
+@software{instunisia2026,
+  title     = {ins-tunisia-mcp: MCP Server for Tunisia's National
+               Institute of Statistics (INS) Data Portal},
+  author    = {Gasmi, Tarek},
+  year      = {2026},
+  url       = {https://github.com/tanitdata/ins-tunisia-mcp},
+  note      = {MCP server exposing the INS data portal --- census,
+               demographics, national-accounts and external-trade
+               time series --- as structured tools}
 }
 ```
